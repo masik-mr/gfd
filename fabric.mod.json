@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "pulsereports",
+  "version": "${version}",
+  "name": "PulseReports",
+  "description": "Sleek ClickGUI moderator mod for handling reports (Pulse Visuals style) for Minecraft 1.21.11",
+  "authors": ["You"],
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.pulsereports.PulseReportsClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
